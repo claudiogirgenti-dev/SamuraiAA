@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Samurai AA</string>
+    <string name="maps_listener_label">Samurai AA — Indicazioni Google Maps</string>
+</resources>

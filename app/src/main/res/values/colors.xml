@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="aa_bg">#121212</color>
+    <color name="aa_panel">#191919</color>
+    <color name="aa_panel_alt">#212121</color>
+    <color name="aa_border">#2E2E2E</color>
+    <color name="aa_amber">#F5A623</color>
+    <color name="aa_text">#F3F1EB</color>
+    <color name="aa_muted">#9E9B93</color>
+    <color name="aa_ok">#22C55E</color>
+    <color name="aa_danger">#EF4444</color>
+</resources>

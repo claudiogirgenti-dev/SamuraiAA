@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <style name="Theme.SamuraiAA" parent="Theme.Material3.Dark.NoActionBar">
+        <item name="android:windowBackground">@color/aa_bg</item>
+        <item name="colorPrimary">@color/aa_amber</item>
+        <item name="android:statusBarColor">@color/aa_bg</item>
+        <item name="android:navigationBarColor">@color/aa_bg</item>
+    </style>
+</resources>
